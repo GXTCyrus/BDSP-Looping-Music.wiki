@@ -1,5 +1,3 @@
-# **Converting the audio**
-
 Open Wwise and create a dummy project - don’t add any files or change anything, just instantly save it as a .wproj
 
 Open RingingBloom. Set the Game to ‘None’ under ‘Mode’ at the top. Now open Wem Creator. 
