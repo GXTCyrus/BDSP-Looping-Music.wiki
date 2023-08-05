@@ -6,7 +6,7 @@
 * A Hex Editor with the capacity to search for Signed Int 32 Numeric values, and preferably a colored bookmarking feature (I use [ImHex](https://imhex.werwolv.net/) which is free)
 
 
-# **Before starting**
+### **Before starting**
 
 Dump your game files and make a copy to use for LayeredFS.
 
