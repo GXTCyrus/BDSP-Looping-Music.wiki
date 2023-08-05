@@ -13,7 +13,7 @@ These 4 bytes seem to be the Track ID. The data we’re looking for are all 8 by
 The example picture below shows the data for Battle VS Rival (Track ID: 355833616). I’ve used colored bookmarks to show roughly where all of the relevant bytes are within the data around the Track IDs (in orange):
 
 
-
+![](https://user-images.githubusercontent.com/141517488/258608647-2037621d-18e1-4cb4-adfd-85c1cca5ee8c.png)
 
 
 Most of the data is normally clustered together only separated from the Track IDs by a set of 4 "00" bytes.
@@ -56,7 +56,7 @@ Once you’ve located all the data, select each one and enter the value from Rin
 RingingBloom’s Loop Calculator on occasion gets the numbers slightly off, so an alternative is to manually calculate all the required values. It helps to visualize your audio track as split into 4 parts like so:
 
 
-
+![](https://user-images.githubusercontent.com/141517488/258608655-d7f48d58-7d50-45c3-afbd-ca2a06d22faa.png)
 
 
 * A section – silent audio before B section starts (if you followed the guide and cut off this section, this value will always be 0)
