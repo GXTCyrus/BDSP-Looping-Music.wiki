@@ -103,4 +103,4 @@ There will be no looping C section for these types of tracks, so I label the son
 * Total duration of whole track
 * Duration of B section
 
-On occasion there is more than 1 copy of the data for your Track ID in the .bnk (Track IDs should always be in at least one pair of 4 bytes each). If so, you need to enter all the data into each one until you find the copy that actually plays in the game.
+On occasion there is more than 1 copy of the data for your Track ID in the .bnk. If you get, for example, 4 Search results for a non-looping song, or 8 results for a looping song (ignoring any results that are not a pair of Track IDs together), it means there's a duplicate. You need to enter all the data into each duplicate until you find the copy that actually plays in the game.
