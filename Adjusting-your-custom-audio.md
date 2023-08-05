@@ -1,5 +1,3 @@
-# **Adjusting your custom audio**
-
 Import the custom audio file you want to use into Audacity.
 
 First, ensure that ‘Start and Length of Selection’ is selected in the bottom drop-down box and that both time displays below it are set to ‘hh:mm:ss + milliseconds’.
