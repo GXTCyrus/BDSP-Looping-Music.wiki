@@ -1,5 +1,3 @@
-# **Hex editing Delphis_Main.bnk**
-
 Open RingingBloom’s Loop Calculator and enter the 3 millisecond times you collected earlier in the corresponding boxes. If you followed the guide, “Intro Start” should be 0.
 
 Click ‘Calculate’ and copy-paste the contents of the output box somewhere. If you followed the guide, some numbers will simply be “0” - this is OK, this is because we cut off the beginning and end of the track to simplify the data.
