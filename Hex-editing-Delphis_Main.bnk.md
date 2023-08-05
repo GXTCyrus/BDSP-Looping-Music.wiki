@@ -18,11 +18,11 @@ The example picture below shows the data for Battle VS Rival (Track ID: 35583361
 
 Most of the data is normally clustered together only separated from the Track IDs by a set of 4 "00" bytes.
 
-Select the first set after the top Track ID (light blue in the example) and look at the Double value. If this number is smaller than the first set after the bottom Track ID (pink in the example), then the top section of data most likely corresponds to “Intro”, and the bottom to “Loop”. **If the number is bigger, then the top section is “Loop” and the bottom one is “Intro”. **
+Select the first set after the top Track ID (light blue in the example) and look at the Double value. If this number is smaller than the first set after the bottom Track ID (pink in the example), then the top section of data most likely corresponds to “Intro”, and the bottom to “Loop”. **If the number is bigger, then the top section is “Loop” and the bottom one is “Intro”.**
 
 The sets in yellow and red are a bit trickier to find, but they should almost always be 8 bytes that end in “40”, around the lines containing “H . . [“ (pictured on the right on the very bottom red line, and the bottom yellow line). There may also be an identical set of bytes two lines above it. 
 
-If there are no sets that match yellow in the top section of data, they may be in the bottom section (usually two lines above the red ones). **Again, the ones with the smaller Double value in most cases correspond to “Intro” (yellow), and the larger ones to “Loop” (red). **
+If there are no sets that match yellow in the top section of data, they may be in the bottom section (usually two lines above the red ones). **Again, the ones with the smaller Double value in most cases correspond to “Intro” (yellow), and the larger ones to “Loop” (red).**
 
 I advise color bookmarking all the sets as belonging to “Intro” or “Loop” when you’ve found them to avoid losing them. My example bookmarks are:
 
