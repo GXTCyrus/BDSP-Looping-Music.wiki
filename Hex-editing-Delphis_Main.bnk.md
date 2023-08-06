@@ -1,16 +1,50 @@
-### Getting the values from Loop Calculator
+### Calculating the values
 
-Open RingingBloom’s Loop Calculator and enter the 3 millisecond times you collected earlier in the left boxes, e.g:
+The game needs 10 pieces of data to play looping tracks properly. I'll show them as values relating to the 'sections' of the audio track that I talked about earlier. Here's the picture to refresh your memory:
 
-![](https://user-images.githubusercontent.com/141517488/258636407-601097c8-977c-40d2-a3a4-219a83eb9fbc.png)
+![](https://user-images.githubusercontent.com/141517488/258608655-d7f48d58-7d50-45c3-afbd-ca2a06d22faa.png)
 
-If you followed the guide, “Intro Start” should be 0. Do not change any of the settings or other values on the right boxes.
+The values are:
 
-Click ‘Calculate’ and you should now see some numbers in the output box, e.g:
+* “Intro” 
+    * {minus} Duration of A section (if any)
+    * Duration of A section (if any)
+    * {minus} Duration of C section + D section (if any) 
+    * Total duration of the whole track
+    * Duration of B section
+* “Loop” 
+    * {minus} Duration of A section (if any) + B section
+    * Duration of A section (if any) + B section
+    * {minus} Duration of D section (if any)
+    * Total duration of the whole track
+    * Duration of C section
 
-![](https://user-images.githubusercontent.com/141517488/258636410-be12c9a9-9e56-4775-9717-416d6d1abeb1.png)
+### Example
 
-Copy-paste these contents somewhere. If you followed the guide, some numbers will simply be “0” - this is OK, this is because we cut off the beginning and end of the track to simplify the data.
+I calculated some values from an audio track which, when following the guide, has been edited in Audacity to remove the A and D sections.
+
+These are the times I got from the audio track:
+* A section duration: 0
+* B section duration: 6763
+* C section duration: 46917
+* D section duration: 0
+* Total duration of whole track: 53680
+
+These are the final values to input into Delphis_Main.bnk:
+
+* "Intro"
+    * -0
+    * 0
+    * -46917
+    * 53680
+    * 6763
+* "Loop" 
+    * -6763
+    * 6763
+    * -0
+    * 53680
+    * 46917
+
 
 ### Inputting the values 
 
@@ -52,22 +86,22 @@ The ones in yellow and red are a bit trickier to find, but they should almost al
 
 If there are no sets that match yellow in the top section of data, they may be in the bottom section (usually two lines above the red ones). **Again, the ones with the smaller Double value in most cases correspond to “Intro” (yellow), and the larger ones to “Loop” (red).**
 
-Once you’ve located all the data, select each one and enter the values from RingingBloom Loop Calculator into the "Double" section as shown below -
+Once you’ve located all the data, select each one and enter the values into the "Double" section as shown below -
 
 
 
 * "Intro” - 
-    * Light Blue: {minus} Value 1 
-    * Dark Blue: Value 2
-    * Light Green: {minus} Value 3 
-    * Dark Green: Value 4
-    * Yellow: Value 5
+    * Light Blue: {minus} Duration of A section
+    * Dark Blue: Duration of A section
+    * Light Green: {minus} Duration of C section + D section
+    * Dark Green: Total duration of whole track
+    * Yellow: Duration of B section
 * "Loop” - 
-    * Pink: {minus} Value 1 
-    * Purple: Value 2
-    * Light Brown: {minus} Value 3 
-    * Dark Brown: Value 4
-    * Red: Value 5
+    * Pink: {minus} Duration of A section + B section
+    * Purple: Duration of A section + B section
+    * Light Brown: {minus} Duration of D section
+    * Dark Brown: Total duration of whole track
+    * Red: Duration of C section
 
 Once you’re confident that all the data is in the right place, save a copy of the edited .bnk file and exit.
 
@@ -78,45 +112,12 @@ Now get your new .wem file and the newly edited .bnk file and put them both into
 * If you’re playing with another mod, the files will go in the relevant folder in your mod instead, replacing any files (make sure you back up the original).
 
 
-### Alternative (if you get incorrect looping)
-
-RingingBloom’s Loop Calculator on occasion gets the numbers slightly off, so an alternative is to manually calculate all the required values. It helps to visualize your audio track as split into 4 parts like so:
-
-
-![](https://user-images.githubusercontent.com/141517488/258608655-d7f48d58-7d50-45c3-afbd-ca2a06d22faa.png)
-
-
-* A section – silent audio before B section starts (if you followed the guide and cut off this section, this value will always be 0)
-* B section – the “Intro” section of the track that only plays once
-* C section – the “Loop” section that will play indefinitely once the B section ends
-* D section - remaining audio after C section ends (if you followed the guide and cut off this section, this value will always be 0, unless you’re replacing “Search for the Red Gyarados”)
-
-The data you’ll need to enter into each set of bytes is as follows (in milliseconds only):
-
-
-
-* “Intro” -
-    * Light Blue: {minus} Duration of A section (if any)
-    * Dark Blue: Duration of A section (if any)
-    * Light Green: {minus} Duration of C section + D section (if any) 
-    * Dark Green: Total duration of the whole track
-    * Yellow: Duration of B section
-* “Loop” -
-    * Pink: {minus} Duration of A section (if any) + B section
-    * Purple: Duration of A section (if any) + B section
-    * Light Brown: {minus} Duration of D section (if any)
-    * Dark Brown: Total duration of the whole track
-    * Red: Duration of C section
-
 
 ### Misc Notes
 
 The above info applies to tracks that loop. For tracks that only play once (such as the Credits music), the Search will usually only come up with 2 results. 
 
-RingingBloom’s Loop Calculator won’t work so you will have to use the alternative method.
-
 There will be no looping C section for these types of tracks, so I label the song as B section. The .bnk usually only needs 5 pieces of data for them  - 
-
 
 
 * {minus} Duration of A section (if any)
