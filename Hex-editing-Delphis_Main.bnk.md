@@ -1,10 +1,30 @@
-Open RingingBloom’s Loop Calculator and enter the 3 millisecond times you collected earlier in the corresponding boxes. If you followed the guide, “Intro Start” should be 0.
+### Getting the values from Loop Calculator
 
-Click ‘Calculate’ and copy-paste the contents of the output box somewhere. If you followed the guide, some numbers will simply be “0” - this is OK, this is because we cut off the beginning and end of the track to simplify the data.
+Open RingingBloom’s Loop Calculator and enter the 3 millisecond times you collected earlier in the left boxes, e.g:
 
-In your Hex Editor, open Delphis_Main.bnk. Input your Track ID in the Search function using Numeric Signed Int 32.
+![](https://user-images.githubusercontent.com/141517488/258636407-601097c8-977c-40d2-a3a4-219a83eb9fbc.png)
 
-For looping tracks it should find at least 4 results. Click on the first result; if the data on the left is not showing 4 highlighted sets of 4 bytes each, all the same, located close together, move onto the next result until you see that (the picture below will show you what to look for)
+If you followed the guide, “Intro Start” should be 0. Do not change any of the settings or other values on the right boxes.
+
+Click ‘Calculate’ and you should now see some numbers in the output box, e.g:
+
+![](https://user-images.githubusercontent.com/141517488/258636410-be12c9a9-9e56-4775-9717-416d6d1abeb1.png)
+
+Copy-paste these contents somewhere. If you followed the guide, some numbers will simply be “0” - this is OK, this is because we cut off the beginning and end of the track to simplify the data.
+
+### Inputting the values 
+
+In your Hex Editor, open Delphis_Main.bnk. Input your Track ID in the Search function using Numeric Signed Int 32. This is what it should look like in a program like ImHex:
+
+![](https://user-images.githubusercontent.com/141517488/258636960-1d75aa57-022b-433f-aeff-da9eb2515864.png)
+
+For looping tracks it should find at least 4 results. 
+
+Click on the first result; the data on the left should be showing 4 highlighted sets of 4 bytes each, all the same, located close together, like so: 
+
+![](https://user-images.githubusercontent.com/141517488/258637075-b6f70286-6051-4aa2-9161-61da8ae26653.png)
+
+If not, move on to the next result until you see that.
 
 These 4 bytes seem to be the Track ID. The data we’re looking for are all 8 bytes each and will have "Double" values that are not "E" numbers. 
 
