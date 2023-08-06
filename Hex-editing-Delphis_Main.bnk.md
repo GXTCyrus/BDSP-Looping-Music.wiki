@@ -19,6 +19,8 @@ The values are:
     * Total duration of whole track
     * Duration of C section
 
+Values 1 and 3 on both "Intro" and "Loop" **must always** be minus values, including 0.
+
 ### Example
 
 I calculated some values from an audio track which, following this guide, has been edited in Audacity to remove the A and D sections.
