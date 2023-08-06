@@ -43,7 +43,7 @@ Now lower the volume on the right:
 
 ![](https://user-images.githubusercontent.com/141517488/258634900-fd8099ea-65b4-4cb6-90f6-e610581f7f60.png) 
 
-You want to get it until the peak volume doesn't go above -12db (slightly over is okay). Peak volume will be indicated by a blue line like so: 
+You want to get it until the peak volume doesn't go above -12db (slightly over is okay). When the track is played back, the Peak volume will be indicated by a blue line like so: 
 
 ![](https://user-images.githubusercontent.com/141517488/258634898-127c4e04-dbf2-4006-8519-61b7c745edb7.png) 
 
