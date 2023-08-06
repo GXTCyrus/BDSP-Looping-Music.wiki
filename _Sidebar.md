@@ -1,4 +1,4 @@
-### [Home](https://github.com/GXTCyrus/BDSP-Looping-Music/wiki/Music-with-Custom-Loop-Points-in-BDSP)
+### [Home](https://github.com/GXTCyrus/BDSP-Looping-Music/wiki)
 
 ### [What you'll need](https://github.com/GXTCyrus/BDSP-Looping-Music/wiki/What-you'll-need)
 
