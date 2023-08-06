@@ -13,8 +13,8 @@ To know what values we'll need for the game, it helps to visualize your audio tr
 
 
 * A section – silent audio before B section starts 
-* B section – the “Intro” section of the track that only plays once
-* C section – the “Loop” section that will play indefinitely once the B section ends
+* B section – the intro section of the track that only plays once
+* C section – the looping section that will play indefinitely once the B section ends
 * D section - remaining audio after C section ends
 
 We can simplify the final data we need by making a few edits here.
