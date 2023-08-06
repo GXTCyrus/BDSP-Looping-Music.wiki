@@ -14,7 +14,7 @@ The example picture below shows the data for Battle VS Rival (Track ID: 35583361
 ![](https://user-images.githubusercontent.com/141517488/258608647-2037621d-18e1-4cb4-adfd-85c1cca5ee8c.png)
 
 
-## Finding the correct bytes for each value
+### Finding the correct bytes for each value
 
 Because this data varies per track it can get confusing to find, I advise color bookmarking all the bytes as belonging to “Intro” or “Loop" (see below). My example bookmarks are:
 
@@ -49,7 +49,16 @@ Once you’ve located all the data, select each one and enter the values from Ri
     * Dark Brown: Value 4
     * Red: Value 5
 
-## Alternative (if you get incorrect looping)
+Once you’re confident that all the data is in the right place, save a copy of the edited .bnk file and exit.
+
+Now get your new .wem file and the newly edited .bnk file and put them both into a copy of romfs\Data\StreamingAssets\Audio\GeneratedSoundBanks\Switch.
+
+
+
+* If you’re playing with another mod, the files will go in the relevant folder in your mod instead, replacing any files (make sure you back up the original).
+
+
+### Alternative (if you get incorrect looping)
 
 RingingBloom’s Loop Calculator on occasion gets the numbers slightly off, so an alternative is to manually calculate all the required values. It helps to visualize your audio track as split into 4 parts like so:
 
@@ -79,15 +88,8 @@ The data you’ll need to enter into each set of bytes is as follows (in millise
     * Dark Brown: Total duration of the whole track
     * Red: Duration of C section
 
-Once you’re confident that all the data is in the right place, save a copy of the edited .bnk file and exit.
 
-Now get your new .wem file and the newly edited .bnk file and put them both into a copy of romfs\Data\StreamingAssets\Audio\GeneratedSoundBanks\Switch.
-
-
-
-* If you’re playing with another mod, the files will go in the relevant folder in your mod instead, replacing any files (make sure you back up the original).
-
-## Misc Notes
+### Misc Notes
 
 The above info applies to tracks that loop. For tracks that only play once (such as the Credits music), the Search will usually only come up with 2 results. 
 
