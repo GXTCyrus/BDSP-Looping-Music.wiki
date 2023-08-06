@@ -7,27 +7,27 @@ The game needs 10 pieces of data to play looping tracks properly. I'll show them
 The values are:
 
 * “Intro” 
-    * {minus} Duration of A section (if any)
-    * Duration of A section (if any)
-    * {minus} Duration of C section + D section (if any) 
-    * Total duration of the whole track
+    * {minus} Duration of A section 
+    * Duration of A section 
+    * {minus} Duration of C section + D section
+    * Total duration of whole track
     * Duration of B section
 * “Loop” 
-    * {minus} Duration of A section (if any) + B section
-    * Duration of A section (if any) + B section
-    * {minus} Duration of D section (if any)
-    * Total duration of the whole track
+    * {minus} Duration of A section + B section
+    * Duration of A section + B section
+    * {minus} Duration of D section 
+    * Total duration of whole track
     * Duration of C section
 
 ### Example
 
-I calculated some values from an audio track which, when following the guide, has been edited in Audacity to remove the A and D sections.
+I calculated some values from an audio track which, following this guide, has been edited in Audacity to remove the A and D sections.
 
-These are the times I got from the audio track:
-* A section duration: 0
-* B section duration: 6763
-* C section duration: 46917
-* D section duration: 0
+These are the times I got from the audio track -
+* A section: 0
+* B section: 6763
+* C section: 46917
+* D section: 0
 * Total duration of whole track: 53680
 
 These are the final values to input into Delphis_Main.bnk:
@@ -44,6 +44,8 @@ These are the final values to input into Delphis_Main.bnk:
     * -0
     * 53680
     * 46917
+
+> **Side note:** If you are replacing "Search for the Red Gyarados", you **will** have a D section, so make sure you remember to add this time to Value 3 in both "Intro" and "Loop".
 
 
 ### Inputting the values 
@@ -120,9 +122,9 @@ The above info applies to tracks that loop. For tracks that only play once (such
 There will be no looping C section for these types of tracks, so I label the song as B section. The .bnk usually only needs 5 pieces of data for them  - 
 
 
-* {minus} Duration of A section (if any)
-* Duration of A section (if any)
-* {minus} Duration of D section (if any) 
+* {minus} Duration of A section
+* Duration of A section
+* {minus} Duration of D section
 * Total duration of whole track
 * Duration of B section
 
