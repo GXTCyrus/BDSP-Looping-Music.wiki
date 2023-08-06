@@ -22,15 +22,13 @@ The ones in yellow and red are a bit trickier to find, but they should almost al
 
 If there are no sets that match yellow in the top section of data, they may be in the bottom section (usually two lines above the red ones). **Again, the ones with the smaller Double value in most cases correspond to “Intro” (yellow), and the larger ones to “Loop” (red).**
 
-I advise color bookmarking all the sets as belonging to “Intro” or “Loop” when you’ve found them to avoid losing them. My example bookmarks are:
+Because the data varies it can get really confusing for some tracks, I advise color bookmarking all the bytes as belonging to “Intro” or “Loop” when you’ve found them to avoid losing them. My example bookmarks are:
 
 
 
 * Track ID: Orange
 * “Intro”: Light Blue, Dark Blue, Light Green, Dark Green, Yellow
 * “Loop”: Pink, Purple, Light Brown, Dark Brown, Red
-
-It can get really confusing for some tracks, blame GF/ILCA
 
 Once you’ve located all the data, select each one and enter the values from RingingBloom Loop Calculator into the "Double" section as shown below -
 
