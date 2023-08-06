@@ -14,7 +14,9 @@ The example picture below shows the data for Battle VS Rival (Track ID: 35583361
 ![](https://user-images.githubusercontent.com/141517488/258608647-2037621d-18e1-4cb4-adfd-85c1cca5ee8c.png)
 
 
-Because the data varies it can get really confusing for some tracks, I advise color bookmarking all the bytes as belonging to “Intro” or “Loop” when you’ve found them to avoid losing them. My example bookmarks are:
+## Finding the correct bytes for each value
+
+Because this data varies per track it can get confusing to find, I advise color bookmarking all the bytes as belonging to “Intro” or “Loop" (see below). My example bookmarks are:
 
 
 
@@ -47,7 +49,7 @@ Once you’ve located all the data, select each one and enter the values from Ri
     * Dark Brown: Value 4
     * Red: Value 5
 
-**Alternative (if you get incorrect looping)**
+## Alternative (if you get incorrect looping)
 
 RingingBloom’s Loop Calculator on occasion gets the numbers slightly off, so an alternative is to manually calculate all the required values. It helps to visualize your audio track as split into 4 parts like so:
 
