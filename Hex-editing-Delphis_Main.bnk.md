@@ -8,17 +8,17 @@ For looping tracks it should find at least 4 results. Click on the first result;
 
 These 4 bytes seem to be the Track ID. The data we’re looking for are all 8 bytes each and will have "Double" values that are not "E" numbers. 
 
-The example picture below shows the data for Battle VS Rival (Track ID: 355833616). I’ve used colored bookmarks to show roughly where all of the relevant bytes are within the data around the Track IDs (in orange):
+The example picture below shows the data for Battle VS Rival (Track ID: 355833616). I’ve used colored bookmarks to show the relevant bytes around the Track IDs (in orange):
 
 
 ![](https://user-images.githubusercontent.com/141517488/258608647-2037621d-18e1-4cb4-adfd-85c1cca5ee8c.png)
 
 
-Most of the data is normally clustered together only separated from the Track IDs by a set of 4 "00" bytes.
+Most of them are normally clustered together only separated from the Track IDs by a set of 4 "00" bytes.
 
-Select the first set after the top Track ID (light blue in the example) and look at the Double value. If this number is smaller than the first set after the bottom Track ID (pink in the example), then the top section of data most likely corresponds to “Intro”, and the bottom to “Loop”. **If the number is bigger, then the top section is “Loop” and the bottom one is “Intro”.**
+Select the first set of bytes after the top Track ID (light blue in the example) and look at the Double value. If this number is smaller than the first set after the bottom Track ID (pink in the example), then the top section of data most likely corresponds to “Intro”, and the bottom to “Loop”. **If the number is bigger, then the top section is “Loop” and the bottom one is “Intro”.**
 
-The sets in yellow and red are a bit trickier to find, but they should almost always be 8 bytes that end in “40”, around the lines containing “H . . [“ (pictured on the right on the very bottom red line, and the bottom yellow line). There may also be an identical set of bytes two lines above it. 
+The ones in yellow and red are a bit trickier to find, but they should almost always be 8 bytes that end in “40”, around the lines containing “H . . [“ (pictured on the right on the very bottom red line, and the bottom yellow line). There may also be an identical set of bytes two lines above it. 
 
 If there are no sets that match yellow in the top section of data, they may be in the bottom section (usually two lines above the red ones). **Again, the ones with the smaller Double value in most cases correspond to “Intro” (yellow), and the larger ones to “Loop” (red).**
 
@@ -32,7 +32,7 @@ I advise color bookmarking all the sets as belonging to “Intro” or “Loop�
 
 It can get really confusing for some tracks, blame GF/ILCA
 
-Once you’ve located all the data, select each one and enter the value from RingingBloom Loop Calculator into the "Double" section as shown below -
+Once you’ve located all the data, select each one and enter the values from RingingBloom Loop Calculator into the "Double" section as shown below -
 
 
 
@@ -87,7 +87,7 @@ Now get your new .wem file and the newly edited .bnk file and put them both into
 
 * If you’re playing with another mod, the files will go in the relevant folder in your mod instead, replacing any files (make sure you back up the original).
 
-**Misc Notes**
+## Misc Notes
 
 The above info applies to tracks that loop. For tracks that only play once (such as the Credits music), the Search will usually only come up with 2 results. 
 
