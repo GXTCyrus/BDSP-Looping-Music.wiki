@@ -1,3 +1,9 @@
+# **THIS TUTORIAL IS NOW OUTDATED** 
+
+**New tools have been released which allow for track insertion & editing via VS Code**
+
+**For more information please ask in Team Luminescent's Discord**
+
 ## Replacing Music in Pokemon BDSP, with Custom Loop Points 
 
 This is a guide on how to convert audio to .wem and create custom loop points in BDSP by editing Delphis_Main.bnk. 
